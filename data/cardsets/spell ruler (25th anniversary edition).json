@@ -1,0 +1,1140 @@
+[
+   {
+      "id": 12470447,
+      "name": "Curse of Fiend",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Change the battle positions of all Attack Position monsters on the field to Defense Position and vice-versa. These positions cannot be changed during the turn this card is activated except by the effect of a Spell, Trap or Effect Monster Card. You can only activate this card during your Standby Phase.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/curse-of-fiend-1078",
+      "card_sets": [
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-032",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.09"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E032",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "3.1"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-032",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.9"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN032",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.49"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN032",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 12470447,
+            "image_url": "https://images.ygoprodeck.com/images/cards/12470447.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12470447.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12470447.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.13",
+            "ebay_price": "0.99",
+            "amazon_price": "2.20",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 80168720,
+      "name": "Darkness Approaches",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Discard 2 cards from your hand. Select 1 face-up monster and change it to face-down Defense Position.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/darkness-approaches-6722",
+      "card_sets": [
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-040",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.78"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E040",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "8.13"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-040",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.68"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN040",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "2.21"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN040",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 80168720,
+            "image_url": "https://images.ygoprodeck.com/images/cards/80168720.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/80168720.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/80168720.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.15",
+            "ebay_price": "0.99",
+            "amazon_price": "1.29",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 95051344,
+      "name": "Eternal Rest",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Destroy all monsters equipped with Equip Cards.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/eternal-rest-7912",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN036",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-060",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.58"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E060",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.42"
+         },
+         {
+            "set_name": "Speed Duel: Scars of Battle",
+            "set_code": "SBSC-EN038",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.19"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-060",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.22"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN060",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "3.24"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN060",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Starter Deck: Joey",
+            "set_code": "SDJ-039",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.32"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 95051344,
+            "image_url": "https://images.ygoprodeck.com/images/cards/95051344.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95051344.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95051344.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "0.99",
+            "amazon_price": "0.20",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 17653779,
+      "name": "Fairy's Hand Mirror",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "When your opponent activates a Spell Card that targets exactly 1 monster (and no other cards) on the field: Target another card that would be an appropriate target; that Spell now targets the new target.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/fairy-s-hand-mirror-1536",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN025",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 4: Joey's World Mega Pack",
+            "set_code": "LCJW-EN106",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-041",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.3"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E041",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "15.32"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-041",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.3"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN041",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.45"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN041",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 17653779,
+            "image_url": "https://images.ygoprodeck.com/images/cards/17653779.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/17653779.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/17653779.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "1.50",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 56594520,
+      "name": "Gaia Power",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "All EARTH monsters gain 500 ATK and lose 400 DEF.",
+      "race": "Field",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gaia-power-4818",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN059",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN078",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.24"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-096",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "4.44"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E096",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN077",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.75"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-096",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.42"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN096",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.45"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN096",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Starter Deck 2006",
+            "set_code": "YSD-EN022",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 56594520,
+            "image_url": "https://images.ygoprodeck.com/images/cards/56594520.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/56594520.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/56594520.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "0.99",
+            "amazon_price": "1.46",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 16762927,
+      "name": "Gravekeeper's Servant",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "Your opponent must send 1 card from the top of their Deck to the Graveyard to declare an attack.",
+      "race": "Continuous",
+      "archetype": "Gravekeeper's",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gravekeeper-s-servant-1443",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN017",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN056",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.73"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-031",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.94"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E031",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "3.95"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN055",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "6.86"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-031",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.58"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN031",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.99"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN031",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 16762927,
+            "image_url": "https://images.ygoprodeck.com/images/cards/16762927.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16762927.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16762927.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "1.99",
+            "amazon_price": "3.38",
+            "coolstuffinc_price": "1.99"
+         }
+      ]
+   },
+   {
+      "id": 90020065,
+      "name": "Jigen Bakudan",
+      "typeline": [
+         "Pyro",
+         "Flip",
+         "Effect"
+      ],
+      "type": "Flip Effect Monster",
+      "humanReadableCardType": "Flip Effect Monster",
+      "frameType": "effect",
+      "desc": "FLIP: After this card is flipped, Tribute it during your Standby Phase to destroy all monsters you control and inflict damage equal to half of the total ATK of the destroyed cards (excluding this monster) to your opponent.",
+      "race": "Pyro",
+      "atk": 200,
+      "def": 1000,
+      "level": 2,
+      "attribute": "FIRE",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/jigen-bakudan-7522",
+      "card_sets": [
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-074",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.69"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E074",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "3.84"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-074",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.08"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN074",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.45"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN074",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN074",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Starter Deck: Pegasus",
+            "set_code": "SDP-012",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.62"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 90020065,
+            "image_url": "https://images.ygoprodeck.com/images/cards/90020065.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/90020065.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/90020065.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.19",
+            "ebay_price": "0.99",
+            "amazon_price": "1.37",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 81777047,
+      "name": "Luminous Spark",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "All LIGHT monsters gain 500 ATK and lose 400 DEF.",
+      "race": "Field",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/luminous-spark-6862",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN063",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN082",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.15"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-100",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.95"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E100",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN081",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "4.24"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-100",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.72"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN100",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN100",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 81777047,
+            "image_url": "https://images.ygoprodeck.com/images/cards/81777047.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81777047.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81777047.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "1.00",
+            "amazon_price": "1.76",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 19384334,
+      "name": "Molten Destruction",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "All FIRE monsters gain 500 ATK and lose 400 DEF.",
+      "race": "Field",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/molten-destruction-1672",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN061",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN080",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.77"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-098",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.64"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E098",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "11.04"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN079",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "4.02"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-098",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.58"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN098",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN098",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Structure Deck: Blaze of Destruction",
+            "set_code": "SD3-EN016",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.51"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 19384334,
+            "image_url": "https://images.ygoprodeck.com/images/cards/19384334.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/19384334.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/19384334.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "0.99",
+            "amazon_price": "1.48",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 45778932,
+      "name": "Rising Air Current",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "All WIND monsters gain 500 ATK and lose 400 DEF.",
+      "race": "Field",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/rising-air-current-3898",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN062",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN081",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.55"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-099",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.87"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E099",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "4.17"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN080",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.65"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-099",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.38"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN099",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.24"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN099",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 45778932,
+            "image_url": "https://images.ygoprodeck.com/images/cards/45778932.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45778932.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45778932.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.06",
+            "ebay_price": "0.99",
+            "amazon_price": "1.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 3797883,
+      "name": "Slot Machine",
+      "typeline": [
+         "Machine",
+         "Normal"
+      ],
+      "type": "Normal Monster",
+      "humanReadableCardType": "Normal Monster",
+      "frameType": "normal",
+      "desc": "The machine's ability is said to vary according to its slot results.",
+      "race": "Machine",
+      "atk": 2000,
+      "def": 2300,
+      "level": 7,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/slot-machine-340",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN014",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 4: Joey's World Mega Pack",
+            "set_code": "LCJW-EN172",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-028",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "2.21"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E028",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "9.81"
+         },
+         {
+            "set_name": "Speed Duel: Scars of Battle",
+            "set_code": "SBSC-EN025",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.03"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-028",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.43"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN028",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "2.95"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN028",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 3797883,
+            "image_url": "https://images.ygoprodeck.com/images/cards/3797883.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/3797883.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/3797883.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.09",
+            "ebay_price": "2.50",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 43641473,
+      "name": "Tailor of the Fickle",
+      "type": "Spell Card",
+      "humanReadableCardType": "Quick-Play Spell",
+      "frameType": "spell",
+      "desc": "Switch 1 Equip Card equipped to a monster to another correct target.",
+      "race": "Quick-Play",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/tailor-of-the-fickle-3720",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN026",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-042",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.55"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E042",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.77"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-042",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.2"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN042",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "2.45"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN042",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 43641473,
+            "image_url": "https://images.ygoprodeck.com/images/cards/43641473.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43641473.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43641473.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 82003859,
+      "name": "Toll",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "Each player must pay 500 Life Points to declare an attack.",
+      "race": "Continuous",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/toll-6889",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-034",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "2.41"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E034",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-034",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.48"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN034",
+            "set_rarity": "Super Short Print",
+            "set_rarity_code": "(SSP)",
+            "set_price": "1.96"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN034",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 82003859,
+            "image_url": "https://images.ygoprodeck.com/images/cards/82003859.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82003859.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82003859.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.09",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "1.26",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 82999629,
+      "name": "Umiiruka",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "Increase the ATK of all WATER monsters by 500 points and decrease their DEF by 400 points.",
+      "race": "Field",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/umiiruka-6968",
+      "card_sets": [
+         {
+            "set_name": "Dark Beginning 1",
+            "set_code": "DB1-EN060",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Legends",
+            "set_code": "DLG1-EN079",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.53"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-097",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.84"
+         },
+         {
+            "set_name": "Magic Ruler",
+            "set_code": "MRL-E097",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Retro Pack",
+            "set_code": "RP01-EN078",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.06"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-097",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.28"
+         },
+         {
+            "set_name": "Spell Ruler",
+            "set_code": "SRL-EN097",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "4.31"
+         },
+         {
+            "set_name": "Spell Ruler (25th Anniversary Edition)",
+            "set_code": "SRL-EN097",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 82999629,
+            "image_url": "https://images.ygoprodeck.com/images/cards/82999629.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/82999629.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/82999629.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "0.99",
+            "amazon_price": "1.19",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   }
+]

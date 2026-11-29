@@ -1,0 +1,3779 @@
+[
+   {
+      "id": 71821687,
+      "name": "Ascator, Dawnwalker",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can discard 1 card; Special Summon this card from your hand in Defense Position, then you can Special Summon 1 \"Fire Ant Ascator\" from your hand or Deck. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Synchro Monsters. You can only use this effect of \"Ascator, Dawnwalker\" once per turn.",
+      "race": "Spellcaster",
+      "atk": 2300,
+      "def": 1500,
+      "level": 5,
+      "attribute": "EARTH",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/ascator-dawnwalker-10365",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN024",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "11.3"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN050",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Structure Deck: The Crimson King",
+            "set_code": "SDCK-EN021",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 71821687,
+            "image_url": "https://images.ygoprodeck.com/images/cards/71821687.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/71821687.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/71821687.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.18",
+            "tcgplayer_price": "0.21",
+            "ebay_price": "1.50",
+            "amazon_price": "0.70",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 65743242,
+      "name": "Call of the Earthbound",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "When an opponent's monster declares an attack: You choose the target of the attack.",
+      "race": "Normal",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/call-of-the-earthbound-5536",
+      "card_sets": [
+         {
+            "set_name": "Battles of Legend: Monster Mayhem",
+            "set_code": "BLMM-EN174",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN011",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN020",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.91"
+         },
+         {
+            "set_name": "Phantom Darkness",
+            "set_code": "PTDN-EN096",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 65743242,
+            "image_url": "https://images.ygoprodeck.com/images/cards/65743242.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/65743242.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/65743242.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.02",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "0.99",
+            "amazon_price": "0.89",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 14509651,
+      "name": "Curse Necrofear",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Cannot be Normal Summoned/Set. Must be Special Summoned by a card effect. You can target 3 of your banished Fiend monsters; Special Summon this card from your hand, and if you do, shuffle those banished monsters into the Deck. During the End Phase, if this card is in the GY because it was destroyed in your Monster Zone by an opponent's card and sent there this turn: Special Summon this card from your GY, then, you can destroy cards your opponent controls, up to the number of face-up Spells/Traps you control with different names. You can only use each effect of \"Curse Necrofear\" once per turn.",
+      "race": "Fiend",
+      "atk": 2800,
+      "def": 2200,
+      "level": 8,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/curse-necrofear-10297",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN001",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "26.83"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN009",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "3.65"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 14509651,
+            "image_url": "https://images.ygoprodeck.com/images/cards/14509651.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14509651.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14509651.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "1.26",
+            "tcgplayer_price": "0.88",
+            "ebay_price": "1.99",
+            "amazon_price": "2.07",
+            "coolstuffinc_price": "1.99"
+         }
+      ]
+   },
+   {
+      "id": 12071500,
+      "name": "Dark Calling",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Fusion Summon 1 Fusion Monster from your Extra Deck, that must be Special Summoned with \"Dark Fusion\", by banishing the Fusion Materials listed on it from your hand and/or GY. (This is treated as a Fusion Summon with \"Dark Fusion\".)",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-calling-1039",
+      "card_sets": [
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN019",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "4.21"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN100",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN022",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN035",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.13"
+         },
+         {
+            "set_name": "Magnificent Mavens",
+            "set_code": "MAMA-EN082",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA14",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel Tournament Pack 6",
+            "set_code": "STP6-EN013",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 12071500,
+            "image_url": "https://images.ygoprodeck.com/images/cards/12071500.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/12071500.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/12071500.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.08",
+            "tcgplayer_price": "0.15",
+            "ebay_price": "0.99",
+            "amazon_price": "3.89",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 94820406,
+      "name": "Dark Fusion",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Fusion Summon 1 Fiend Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Material. Your opponent cannot target it with card effects this turn.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-fusion-7892",
+      "card_sets": [
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN018",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gladiator's Assault",
+            "set_code": "GLAS-EN047",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN099",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN021",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN034",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.92"
+         },
+         {
+            "set_name": "OTS Tournament Pack 27",
+            "set_code": "OP27-EN003",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA11",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA11",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA13",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA13",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 94820406,
+            "image_url": "https://images.ygoprodeck.com/images/cards/94820406.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/94820406.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/94820406.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.28",
+            "ebay_price": "4.89",
+            "amazon_price": "1.79",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 31829185,
+      "name": "Dark Necrofear",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 3 Fiend monsters from your GY. During the End Phase, if this card is in your GY because it was destroyed in your Monster Zone by an opponent's card and sent there this turn: Target 1 face-up monster your opponent controls; equip this card to that target. While this card is equipped to a monster by this effect, take control of that monster.",
+      "race": "Fiend",
+      "atk": 2200,
+      "def": 2800,
+      "level": 8,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-necrofear-2703",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Five",
+            "set_code": "CP05-EN006",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Beginning 2",
+            "set_code": "DB-EN72",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Beginning 2",
+            "set_code": "DB2-EN004",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duel Terminal 2",
+            "set_code": "DT02-EN056",
+            "set_rarity": "Duel Terminal Rare Parallel Rare",
+            "set_rarity_code": "(DRPR)",
+            "set_price": "7.39"
+         },
+         {
+            "set_name": "Duelist League Series 2 participation cards",
+            "set_code": "DL2-002",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "3.69"
+         },
+         {
+            "set_name": "Duelist League Series 2 participation cards",
+            "set_code": "DL2-EN002",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "3.28"
+         },
+         {
+            "set_name": "Duelist Pack: Battle City",
+            "set_code": "DPBC-EN033",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Rivals of the Pharaoh",
+            "set_code": "DPRP-EN040",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Labyrinth of Nightmare",
+            "set_code": "LON-065",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "6.59"
+         },
+         {
+            "set_name": "Labyrinth of Nightmare",
+            "set_code": "LON-E065",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "10.39"
+         },
+         {
+            "set_name": "Labyrinth of Nightmare",
+            "set_code": "LON-EN065",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Legendary Collection 3: Yugi's World",
+            "set_code": "LC03-EN002",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "3.68"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN006",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN002",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Master Collection Volume 1",
+            "set_code": "MC1-EN005",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "6.09"
+         },
+         {
+            "set_name": "Retro Pack 2",
+            "set_code": "RP02-EN042",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel Starter Decks: Twisted Nightmares",
+            "set_code": "SS05-ENA01",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.23"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 31829185,
+            "image_url": "https://images.ygoprodeck.com/images/cards/31829185.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/31829185.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/31829185.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "1.50",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 16625614,
+      "name": "Dark Sanctuary",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "If a \"Spirit Message\" card would be placed on your field with \"Destiny Board\", you can Special Summon it as a Normal Monster (Fiend/DARK/Level 1/ATK 0/DEF 0) instead, and if you do, it is unaffected by card effects, except \"Destiny Board\", and cannot be targeted for attacks, but does not prevent your opponent from attacking you directly. When an opponent's monster declares an attack: Toss a coin and if the result is heads, negate the attack, and if you do, inflict damage to your opponent equal to half the current ATK of that opponent's monster.",
+      "race": "Field",
+      "archetype": "Spirit Message",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-sanctuary-1431",
+      "card_sets": [
+         {
+            "set_name": "Duelist Pack: Rivals of the Pharaoh",
+            "set_code": "DPRP-EN011",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "4.64"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN009",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN016",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.12"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 16625614,
+            "image_url": "https://images.ygoprodeck.com/images/cards/16625614.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16625614.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16625614.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.24",
+            "ebay_price": "0.99",
+            "amazon_price": "0.96",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 51993760,
+      "name": "Dark Spirit of Banishment",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If your opponent's monster attacks, at the start of the Damage Step: You can send this card from your hand or field to the GY, then target 1 Level 8 Fiend monster in your GY; Special Summon it, but its effects are negated, and if you do, change the attack target to it and perform damage calculation. If a Level 8 Fiend monster(s) is sent to your GY while this card is in your GY (except during the Damage Step): You can add this card to your hand. You can only use each effect of \"Dark Spirit of Banishment\" once per turn.",
+      "race": "Fiend",
+      "atk": 1600,
+      "def": 0,
+      "level": 3,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-spirit-of-banishment-10298",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN002",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.99"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN010",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.96"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 51993760,
+            "image_url": "https://images.ygoprodeck.com/images/cards/51993760.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/51993760.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/51993760.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.19",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "3.93",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 87988305,
+      "name": "Dark Spirit of Malice",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "When your opponent activates a card or effect (Quick Effect): You can send this card from your hand or field to the GY, then target 1 Level 8 Fiend monster in your GY; Special Summon it, but its effects are negated. If a Level 8 Fiend monster(s) is sent to your GY while this card is in your GY (except during the Damage Step): You can add this card to your hand. You can only use each effect of \"Dark Spirit of Malice\" once per turn.",
+      "race": "Fiend",
+      "atk": 1600,
+      "def": 0,
+      "level": 3,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-spirit-of-malice-10299",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN003",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.99"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN011",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.19"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 87988305,
+            "image_url": "https://images.ygoprodeck.com/images/cards/87988305.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/87988305.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/87988305.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.06",
+            "tcgplayer_price": "0.24",
+            "ebay_price": "0.99",
+            "amazon_price": "14.23",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 14386013,
+      "name": "Dark Spirit's Mastery",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Discard 1 card; add 1 \"Destiny Board\" or 1 Level 8 Fiend monster from your Deck or GY to your hand. You can banish this card from your GY, except the turn this card was sent to the GY; place any number of \"Destiny Board\" and/or \"Spirit Message\" cards with different names from your hand or GY on the bottom of the Deck in any order, then draw the same number of cards. You can only use each effect of \"Dark Spirit's Mastery\" once per turn.",
+      "race": "Normal",
+      "archetype": "Spirit Message",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dark-spirit-s-mastery-10300",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN004",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "3.9"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN017",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.2"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 14386013,
+            "image_url": "https://images.ygoprodeck.com/images/cards/14386013.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14386013.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14386013.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.30",
+            "tcgplayer_price": "0.64",
+            "ebay_price": "4.49",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 51644030,
+      "name": "Diabound Kernel",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card declares an attack: It gains 600 ATK. (Quick Effect): You can target 1 face-up monster your opponent controls; it loses ATK equal to this card's current ATK until the end of this turn, then banish this card until the Standby Phase of the next turn. You can only use this effect of \"Diabound Kernel\" once per turn.",
+      "race": "Fiend",
+      "atk": 1800,
+      "def": 1200,
+      "level": 5,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/diabound-kernel-8298",
+      "card_sets": [
+         {
+            "set_name": "Duelist Saga",
+            "set_code": "DUSA-EN026",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "1.37"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN008",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN008",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.89"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 51644030,
+            "image_url": "https://images.ygoprodeck.com/images/cards/51644030.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/51644030.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/51644030.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.13",
+            "ebay_price": "0.99",
+            "amazon_price": "0.89",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 78700060,
+      "name": "Doomcaliber Knight",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Cannot be Special Summoned. If a monster effect is activated (Quick Effect): Tribute this face-up card; negate the activation, and if you do, destroy that monster.",
+      "race": "Fiend",
+      "atk": 1900,
+      "def": 1800,
+      "level": 4,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/doomcaliber-knight-6612",
+      "card_sets": [
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN062",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN062",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack: Epic Dawn",
+            "set_code": "BP01-EN141",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack: Epic Dawn",
+            "set_code": "BP01-EN141",
+            "set_rarity": "Starfoil Rare",
+            "set_rarity_code": "(SFR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Saga",
+            "set_code": "DUSA-EN056",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "2.28"
+         },
+         {
+            "set_name": "Gold Series 4: Pyramids Edition",
+            "set_code": "GLD4-EN023",
+            "set_rarity": "Gold Rare",
+            "set_rarity_code": "(GUR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN007",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN005",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.94"
+         },
+         {
+            "set_name": "Premium Gold: Return of the Bling",
+            "set_code": "PGL2-EN077",
+            "set_rarity": "Gold Rare",
+            "set_rarity_code": "(GUR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Shonen Jump Championship 2008 Prize Card",
+            "set_code": "SJCS-EN006",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Turbo Pack: Booster One",
+            "set_code": "TU01-EN001",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 78700060,
+            "image_url": "https://images.ygoprodeck.com/images/cards/78700060.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78700060.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78700060.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.16",
+            "ebay_price": "1.95",
+            "amazon_price": "0.78",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 44710391,
+      "name": "Earthbound Geoglyph",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "While any Level 10 monsters are on the field, this card cannot be targeted or destroyed by card effects. You can treat 1 Synchro Monster as 2 Tributes for the Tribute Summon of an \"Earthbound Immortal\" monster. If a Synchro Monster(s) is Special Summoned (except during the Damage Step): You can add 1 \"Earthbound Immortal\" Spell/Trap from your Deck to your hand. You can only use this effect of \"Earthbound Geoglyph\" once per turn.",
+      "race": "Field",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/earthbound-geoglyph-10369",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN026",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.04"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN056",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.21"
+         },
+         {
+            "set_name": "Maze of Millennia",
+            "set_code": "MZMI-EN052",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 44710391,
+            "image_url": "https://images.ygoprodeck.com/images/cards/44710391.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44710391.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44710391.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "1.00",
+            "amazon_price": "0.29",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 45836982,
+      "name": "Earthbound Greater Linewalker",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If you control a Synchro Monster(s) and have a Synchro Monster(s) in your GY: You can Special Summon this card from your hand. During your Main Phase: You can add 1 \"Earthbound Immortal\" monster from your Deck or GY to your hand. If an \"Earthbound Immortal\" monster is Normal Summoned while this monster is on the field: You can make your opponent's LP 3000. You can only use each effect of \"Earthbound Greater Linewalker\" once per turn.",
+      "race": "Fiend",
+      "atk": 2900,
+      "def": 2900,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/earthbound-greater-linewalker-10340",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN023",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "1.55"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN049",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.21"
+         },
+         {
+            "set_name": "Maze of Millennia",
+            "set_code": "MZMI-EN050",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 45836982,
+            "image_url": "https://images.ygoprodeck.com/images/cards/45836982.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45836982.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45836982.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.08",
+            "tcgplayer_price": "0.09",
+            "ebay_price": "1.89",
+            "amazon_price": "0.49",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 46263076,
+      "name": "Earthbound Immortal Ccapac Apu",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters cannot target this card for attacks. This card can attack directly. If this card destroys an opponent's monster by battle: Inflict damage to your opponent equal to the destroyed monster's original ATK.",
+      "race": "Fiend",
+      "atk": 3000,
+      "def": 2500,
+      "level": 10,
+      "attribute": "DARK",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/earthbound-immortal-ccapac-apu-3946",
+      "card_sets": [
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN147",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN000",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN039",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.91"
+         },
+         {
+            "set_name": "Raging Battle",
+            "set_code": "RGBT-EN020",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Raging Battle",
+            "set_code": "RGBT-EN020",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 46263076,
+            "image_url": "https://images.ygoprodeck.com/images/cards/46263076.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/46263076.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/46263076.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.15",
+            "tcgplayer_price": "0.12",
+            "ebay_price": "0.99",
+            "amazon_price": "0.60",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 64187086,
+      "name": "Earthbound Immortal Revival",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Discard 1 card, then target 1 \"Earthbound Immortal\" monster and 1 Field Spell in your GY; add those targets to your hand.",
+      "race": "Normal",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/earthbound-immortal-revival-5415",
+      "card_sets": [
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN156",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.41"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN056",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN055",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.94"
+         },
+         {
+            "set_name": "Stardust Overdrive",
+            "set_code": "SOVR-EN087",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 64187086,
+            "image_url": "https://images.ygoprodeck.com/images/cards/64187086.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/64187086.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/64187086.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 41181774,
+      "name": "Earthbound Immortal Wiraqocha Rasca",
+      "typeline": [
+         "Winged Beast",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters cannot target this card for attacks. This card can attack directly. If this card is Normal Summoned: Target 1 to 3 cards you control, but not more than your opponent has in their hand; shuffle them into the Deck, then discard the same number of random cards from your opponent's hand (or as many as possible), and if you do, this card gains 1000 ATK for each card discarded by this effect.",
+      "race": "Winged Beast",
+      "atk": 100,
+      "def": 100,
+      "level": 10,
+      "attribute": "DARK",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/earthbound-immortal-wiraqocha-rasca-3511",
+      "card_sets": [
+         {
+            "set_name": "Collectible Tins 2009 Wave 2",
+            "set_code": "CT06-EN004",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "5.75"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN150",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN028",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN044",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.13"
+         },
+         {
+            "set_name": "Stardust Overdrive",
+            "set_code": "SOVR-EN026",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Stardust Overdrive",
+            "set_code": "SOVR-EN026",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 41181774,
+            "image_url": "https://images.ygoprodeck.com/images/cards/41181774.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41181774.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41181774.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "2.99",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 13650422,
+      "name": "Evil HERO Adusted Gold",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can discard this card; add 1 \"Dark Fusion\", or 1 card that specifically lists \"Dark Fusion\" in its text, from your Deck to your hand, except \"Evil HERO Adusted Gold\". You can only use this effect of \"Evil HERO Adusted Gold\" once per turn. Cannot attack unless you control a Fusion Monster.",
+      "race": "Fiend",
+      "atk": 2100,
+      "def": 800,
+      "level": 4,
+      "attribute": "LIGHT",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-adusted-gold-10358",
+      "card_sets": [
+         {
+            "set_name": "Brothers of Legend",
+            "set_code": "BROL-EN068",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN013",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "20.48"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN025",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Collector's Rare",
+            "set_rarity_code": "(CR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Platinum Secret Rare",
+            "set_rarity_code": "(PS)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Quarter Century Secret Rare",
+            "set_rarity_code": "",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN029",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 13650422,
+            "image_url": "https://images.ygoprodeck.com/images/cards/13650422.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/13650422.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/13650422.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.24",
+            "tcgplayer_price": "0.27",
+            "ebay_price": "3.99",
+            "amazon_price": "19.48",
+            "coolstuffinc_price": "3.99"
+         }
+      ]
+   },
+   {
+      "id": 95943058,
+      "name": "Evil HERO Infernal Gainer",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "During your Main Phase 1: You can banish this card from the field, then target 1 Fiend monster you control; that target can make a second attack during each Battle Phase while you control it face-up. Once per turn, during your second Standby Phase after this card was banished to activate this effect: Special Summon this card in Attack Position.",
+      "race": "Fiend",
+      "atk": 1600,
+      "def": 0,
+      "level": 4,
+      "attribute": "EARTH",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-infernal-gainer-7988",
+      "card_sets": [
+         {
+            "set_name": "Battle Pack 3: Monster League",
+            "set_code": "BP03-EN032",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 3: Monster League",
+            "set_code": "BP03-EN032",
+            "set_rarity": "Shatterfoil Rare",
+            "set_rarity_code": "(SHR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN007",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gladiator's Assault",
+            "set_code": "GLAS-EN004",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN030",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.31"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN018",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN023",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.11"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA07",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 95943058,
+            "image_url": "https://images.ygoprodeck.com/images/cards/95943058.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95943058.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95943058.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.12",
+            "ebay_price": "2.49",
+            "amazon_price": "0.98",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 50304345,
+      "name": "Evil HERO Infernal Prodigy",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If you control no monsters, you can Special Summon this card (from your hand) in Attack Position. Once per turn, during the End Phase, if this card was Tributed this turn to Tribute Summon a \"HERO\" monster: Draw 1 card.",
+      "race": "Fiend",
+      "atk": 300,
+      "def": 600,
+      "level": 2,
+      "attribute": "DARK",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-infernal-prodigy-4287",
+      "card_sets": [
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN008",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "12.71"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN031",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "3.18"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN024",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA08",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel Tournament Pack 6",
+            "set_code": "STP6-EN007",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 50304345,
+            "image_url": "https://images.ygoprodeck.com/images/cards/50304345.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/50304345.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/50304345.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.14",
+            "tcgplayer_price": "0.24",
+            "ebay_price": "1.50",
+            "amazon_price": "0.49",
+            "coolstuffinc_price": "0.79"
+         }
+      ]
+   },
+   {
+      "id": 86165817,
+      "name": "Evil HERO Malicious Bane",
+      "typeline": [
+         "Fiend",
+         "Fusion",
+         "Effect"
+      ],
+      "type": "Fusion Monster",
+      "humanReadableCardType": "Fusion Effect Monster",
+      "frameType": "fusion",
+      "desc": "1 \"Evil HERO\" monster + 1 Level 5 or higher monster\r\nMust be Special Summoned with \"Dark Fusion\". Cannot be destroyed by battle or card effects. During your Main Phase: You can destroy all monsters your opponent controls with ATK less than or equal to this card's, also this card gains 200 ATK for each monster destroyed this way, also you cannot declare an attack for the rest of this turn, except with \"HERO\" monsters. You can only use this effect of \"Evil HERO Malicious Bane\" once per turn.",
+      "race": "Fiend",
+      "atk": 3000,
+      "def": 3000,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-malicious-bane-10339",
+      "card_sets": [
+         {
+            "set_name": "Brothers of Legend",
+            "set_code": "BROL-EN069",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN012",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "24.25"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN033",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "OTS Tournament Pack 27",
+            "set_code": "OP27-EN021",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 86165817,
+            "image_url": "https://images.ygoprodeck.com/images/cards/86165817.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86165817.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86165817.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.28",
+            "tcgplayer_price": "0.28",
+            "ebay_price": "4.29",
+            "amazon_price": "2.98",
+            "coolstuffinc_price": "3.99"
+         }
+      ]
+   },
+   {
+      "id": 58554959,
+      "name": "Evil HERO Malicious Edge",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If your opponent controls a monster, you can Tribute Summon this card face-up with 1 Tribute. If this card attacks a Defense Position monster, inflict piercing battle damage.",
+      "race": "Fiend",
+      "atk": 2600,
+      "def": 1800,
+      "level": 7,
+      "attribute": "EARTH",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-malicious-edge-4980",
+      "card_sets": [
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN054",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN054",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN006",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gladiator's Assault",
+            "set_code": "GLAS-EN003",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gladiator's Assault",
+            "set_code": "GLAS-EN003",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN029",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "8.22"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN017",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN022",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.92"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA01",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 58554959,
+            "image_url": "https://images.ygoprodeck.com/images/cards/58554959.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/58554959.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/58554959.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.18",
+            "tcgplayer_price": "0.21",
+            "ebay_price": "10.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 86676862,
+      "name": "Evil HERO Malicious Fiend",
+      "typeline": [
+         "Fiend",
+         "Fusion",
+         "Effect"
+      ],
+      "type": "Fusion Monster",
+      "humanReadableCardType": "Fusion Effect Monster",
+      "frameType": "fusion",
+      "desc": "\"Evil HERO Malicious Edge\" + 1 Level 6 or higher Fiend monster\nMust be Special Summoned with \"Dark Fusion\". During your opponent's Battle Phase, all monsters they control are changed to face-up Attack Position, and each monster they control must attack this card, if able.",
+      "race": "Fiend",
+      "atk": 3500,
+      "def": 2100,
+      "level": 8,
+      "attribute": "FIRE",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-malicious-fiend-7257",
+      "card_sets": [
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 3",
+            "set_code": "DP06-EN013",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "8.68"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN072",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.93"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN020",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN032",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.04"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA21",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA21",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 86676862,
+            "image_url": "https://images.ygoprodeck.com/images/cards/86676862.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/86676862.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/86676862.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.08",
+            "tcgplayer_price": "0.15",
+            "ebay_price": "1.75",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 45659520,
+      "name": "Evil HERO Sinister Necrom",
+      "typeline": [
+         "Fiend",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can banish this card from your GY; Special Summon 1 \"Evil HERO\" monster from your hand or Deck, except \"Evil HERO Sinister Necrom\". You can only use this effect of \"Evil HERO Sinister Necrom\" once per turn.",
+      "race": "Fiend",
+      "atk": 1600,
+      "def": 1800,
+      "level": 5,
+      "attribute": "DARK",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-hero-sinister-necrom-10368",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN014",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "8.03"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN026",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "OTS Tournament Pack 27",
+            "set_code": "OP27-EN017",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 45659520,
+            "image_url": "https://images.ygoprodeck.com/images/cards/45659520.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/45659520.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/45659520.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.49",
+            "tcgplayer_price": "0.24",
+            "ebay_price": "1.19",
+            "amazon_price": "0.70",
+            "coolstuffinc_price": "1.99"
+         }
+      ]
+   },
+   {
+      "id": 18438874,
+      "name": "Evil Mind",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "If you control a Fiend monster: Activate 1 of these effects, based on the number of monsters in your opponent's GY;\r\n● 1+: Draw 1 card.\r\n● 4+: Add 1 \"HERO\" monster or 1 \"Dark Fusion\" from your Deck to your hand.\r\n● 10+: Add 1 \"Polymerization\" Spell or 1 \"Fusion\" Spell from your Deck to your hand.\r\nYou can only activate 1 \"Evil Mind\" per turn.",
+      "race": "Normal",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/evil-mind-10373",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN016",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "2.23"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN037",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.22"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENA15",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 18438874,
+            "image_url": "https://images.ygoprodeck.com/images/cards/18438874.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/18438874.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/18438874.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.09",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "0.75",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 78275321,
+      "name": "Fire Ant Ascator",
+      "typeline": [
+         "Insect",
+         "Tuner",
+         "Effect"
+      ],
+      "type": "Tuner Monster",
+      "humanReadableCardType": "Tuner Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card is destroyed by battle and sent to the GY: You can target 1 Level 5 monster in your GY; Special Summon that target, but its effects are negated, also send it to the GY during the End Phase of this turn.",
+      "race": "Insect",
+      "atk": 700,
+      "def": 1300,
+      "level": 3,
+      "attribute": "EARTH",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/fire-ant-ascator-6578",
+      "card_sets": [
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN020",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN224",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN030",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN046",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.19"
+         },
+         {
+            "set_name": "Structure Deck: The Crimson King",
+            "set_code": "SDCK-EN020",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 78275321,
+            "image_url": "https://images.ygoprodeck.com/images/cards/78275321.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78275321.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78275321.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.09",
+            "tcgplayer_price": "0.12",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 79086452,
+      "name": "Gimmick Puppet Bisque Doll",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can Special Summon this card (from your hand) by discarding 1 \"Gimmick Puppet\" monster. You can banish this card from your GY; your opponent cannot target \"Gimmick Puppet\" monsters you control with card effects this turn.",
+      "race": "Machine",
+      "atk": 1000,
+      "def": 1000,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-bisque-doll-10366",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN036",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "3.69"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN063",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.23"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 79086452,
+            "image_url": "https://images.ygoprodeck.com/images/cards/79086452.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79086452.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79086452.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.21",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "2.00",
+            "amazon_price": "4.45",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 76543119,
+      "name": "Gimmick Puppet Des Troy",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Once while face-up on the field: You can target 1 \"Gimmick Puppet\" monster on the field; destroy it. When this card is sent from the field to the GY: You can Special Summon 1 or 2 \"Gimmick Puppet\" monsters from your hand.",
+      "race": "Machine",
+      "atk": 1200,
+      "def": 2000,
+      "level": 4,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-des-troy-6442",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN041",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Primal Origin",
+            "set_code": "PRIO-EN095",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 76543119,
+            "image_url": "https://images.ygoprodeck.com/images/cards/76543119.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/76543119.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/76543119.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.22",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 92418590,
+      "name": "Gimmick Puppet Dreary Doll",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If this card is in your GY: You can banish 1 other \"Gimmick Puppet\" monster from your GY; Special Summon this card. You can only use this effect of \"Gimmick Puppet Dreary Doll\" once per turn. Cannot be used as material for an Xyz Summon, except for the Xyz Summon of a \"Gimmick Puppet\" monster.",
+      "race": "Machine",
+      "atk": 0,
+      "def": 0,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-dreary-doll-7701",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN039",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Premium Gold",
+            "set_code": "PGLD-EN001",
+            "set_rarity": "Gold Secret Rare",
+            "set_rarity_code": "(GScR)",
+            "set_price": "1.72"
+         },
+         {
+            "set_name": "The Lost Art Promotion 2024",
+            "set_code": "LART-EN069",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 92418590,
+            "image_url": "https://images.ygoprodeck.com/images/cards/92418590.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/92418590.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/92418590.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.33",
+            "tcgplayer_price": "0.42",
+            "ebay_price": "0.99",
+            "amazon_price": "2.53",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 7593748,
+      "name": "Gimmick Puppet Gigantes Doll",
+      "typeline": [
+         "Machine",
+         "Xyz",
+         "Effect"
+      ],
+      "type": "XYZ Monster",
+      "humanReadableCardType": "Xyz Effect Monster",
+      "frameType": "xyz",
+      "desc": "2 Level 4 \"Gimmick Puppet\" monsters\r\nYou can detach 2 materials from this card, then target up to 2 monsters your opponent controls; gain control of them until the End Phase, also for the rest of this turn you cannot Special Summon monsters, except \"Gimmick Puppet\" monsters, nor declare an attack, except with Xyz Monsters. You can Tribute this card; all monsters you currently control become Level 8 until the end of this turn. You can only use each effect of \"Gimmick Puppet Gigantes Doll\" once per turn.",
+      "race": "Machine",
+      "atk": 0,
+      "def": 2000,
+      "level": 4,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-gigantes-doll-10341",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN034",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "1.53"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN067",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.13"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 7593748,
+            "image_url": "https://images.ygoprodeck.com/images/cards/7593748.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/7593748.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/7593748.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.22",
+            "tcgplayer_price": "0.15",
+            "ebay_price": "0.99",
+            "amazon_price": "4.10",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 8226374,
+      "name": "Gimmick Puppet Humpty Dumpty",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card is Normal or Special Summoned: You can Special Summon 1 \"Gimmick Puppet\" monster from your hand. You can only use this effect of \"Gimmick Puppet Humpty Dumpty\" once per turn.",
+      "race": "Machine",
+      "atk": 0,
+      "def": 100,
+      "level": 4,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-humpty-dumpty-696",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN042",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Premium Gold",
+            "set_code": "PGLD-EN011",
+            "set_rarity": "Gold Secret Rare",
+            "set_rarity_code": "(GScR)",
+            "set_price": "1.44"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 8226374,
+            "image_url": "https://images.ygoprodeck.com/images/cards/8226374.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/8226374.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/8226374.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.17",
+            "tcgplayer_price": "0.39",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 39806198,
+      "name": "Gimmick Puppet Magnet Doll",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If your opponent controls a monster, and all monsters you control are face-up \"Gimmick Puppet\" monsters (min. 1), you can Special Summon this card (from your hand).",
+      "race": "Machine",
+      "atk": 1000,
+      "def": 1000,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-magnet-doll-3375",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN040",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Premium Gold",
+            "set_code": "PGLD-EN002",
+            "set_rarity": "Gold Secret Rare",
+            "set_rarity_code": "(GScR)",
+            "set_price": "3.03"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 39806198,
+            "image_url": "https://images.ygoprodeck.com/images/cards/39806198.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39806198.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39806198.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.19",
+            "tcgplayer_price": "0.30",
+            "ebay_price": "3.99",
+            "amazon_price": "1.95",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 43598843,
+      "name": "Gimmick Puppet Terror Baby",
+      "typeline": [
+         "Machine",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card is Normal Summoned: You can target 1 \"Gimmick Puppet\" monster in your GY, except \"Gimmick Puppet Terror Baby\"; Special Summon it in Defense Position. You can banish this card from your GY; your opponent cannot activate cards or effects in response to the activation of your \"Gimmick Puppet\" monster effects this turn.",
+      "race": "Machine",
+      "atk": 500,
+      "def": 0,
+      "level": 4,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gimmick-puppet-terror-baby-10367",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN035",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "1.09"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN062",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.11"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 43598843,
+            "image_url": "https://images.ygoprodeck.com/images/cards/43598843.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43598843.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43598843.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.22",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "0.99",
+            "amazon_price": "0.60",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 67968069,
+      "name": "Junk Puppet",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Target 1 \"Gimmick Puppet\" monster in your GY; Special Summon it. You can only activate 1 \"Junk Puppet\" per turn.",
+      "race": "Normal",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/junk-puppet-5711",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN044",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Premium Gold",
+            "set_code": "PGLD-EN007",
+            "set_rarity": "Gold Secret Rare",
+            "set_rarity_code": "(GScR)",
+            "set_price": "1.65"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 67968069,
+            "image_url": "https://images.ygoprodeck.com/images/cards/67968069.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/67968069.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/67968069.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.29",
+            "ebay_price": "1.39",
+            "amazon_price": "0.94",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 66818682,
+      "name": "Moon Dragon Quilla",
+      "typeline": [
+         "Dragon",
+         "Synchro",
+         "Effect"
+      ],
+      "type": "Synchro Monster",
+      "humanReadableCardType": "Synchro Effect Monster",
+      "frameType": "synchro",
+      "desc": "\"Supay\" + 1+ non-Tuner monsters\nIf this card is targeted for an attack: Gain LP equal to half the attacking monster's ATK. If this card on the field is destroyed: You can target 1 \"Sun Dragon Inti\" in your GY; Special Summon that target.",
+      "race": "Dragon",
+      "atk": 2500,
+      "def": 2000,
+      "level": 6,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/moon-dragon-quilla-5613",
+      "card_sets": [
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN043",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN043",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN242",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.24"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN033",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN053",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.88"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 66818682,
+            "image_url": "https://images.ygoprodeck.com/images/cards/66818682.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/66818682.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/66818682.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.12",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "2.50",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 75433814,
+      "name": "Number 40: Gimmick Puppet of Strings",
+      "typeline": [
+         "Machine",
+         "Xyz",
+         "Effect"
+      ],
+      "type": "XYZ Monster",
+      "humanReadableCardType": "Xyz Effect Monster",
+      "frameType": "xyz",
+      "desc": "2 Level 8 monsters\nOnce per turn: You can detach 1 material from this card; place 1 String Counter on each face-up monster on the field, except this card. Once per turn, during the next End Phase of the opponent of the player who placed a String Counter(s) by this effect: Destroy the monsters with String Counters, and if you do, inflict 500 damage to your opponent for each monster destroyed.",
+      "race": "Machine",
+      "atk": 3000,
+      "def": 2000,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/number-40-gimmick-puppet-of-strings-6350",
+      "card_sets": [
+         {
+            "set_name": "2013 Collectible Tins Wave 1",
+            "set_code": "CT10-EN011",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.63"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN043",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Weekly Shonen Jump Alpha December 2012 membership promotional card",
+            "set_code": "JUMP-EN063",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "10.88"
+         }
+      ],
+      "banlist_info": {
+         "ban_tcg": "Limited",
+         "ban_ocg": "Limited"
+      },
+      "card_images": [
+         {
+            "id": 75433814,
+            "image_url": "https://images.ygoprodeck.com/images/cards/75433814.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/75433814.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/75433814.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.79",
+            "tcgplayer_price": "0.73",
+            "ebay_price": "1.18",
+            "amazon_price": "1.03",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 42280216,
+      "name": "Oracle of the Sun",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If only your opponent controls a monster, you can Special Summon this card (from your hand). When this card on the field is destroyed and sent to the GY: You can add 1 \"Fire Ant Ascator\" or \"Supay\" from your Deck to your hand.",
+      "race": "Spellcaster",
+      "atk": 1000,
+      "def": 2000,
+      "level": 5,
+      "attribute": "LIGHT",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/oracle-of-the-sun-3605",
+      "card_sets": [
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN019",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN087",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN087",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN223",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.17"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN029",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN045",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.98"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 42280216,
+            "image_url": "https://images.ygoprodeck.com/images/cards/42280216.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/42280216.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/42280216.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "1.49",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 6471156,
+      "name": "Perform Puppet",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "You can banish 1 \"Gimmick Puppet\" monster from your GY; all monsters you currently control become that banished monster's Level, until the end of this turn (even if this card leaves the field). If a face-up \"Gimmick Puppet\" monster(s) you control is destroyed by battle or an opponent's card effect and sent to the GY: You can target 1 of your banished \"Gimmick Puppet\" monsters; Special Summon it. You can only use each effect of \"Perform Puppet\" once per turn.",
+      "race": "Continuous",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/perform-puppet-10376",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN037",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "1.25"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN068",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.91"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 6471156,
+            "image_url": "https://images.ygoprodeck.com/images/cards/6471156.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/6471156.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/6471156.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.04",
+            "tcgplayer_price": "0.12",
+            "ebay_price": "0.99",
+            "amazon_price": "0.59",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 44536921,
+      "name": "Predaplanning",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "Send 1 \"Predaplant\" monster from your Deck to the GY; place 1 Predator Counter on each face-up monster on the field, and if you do, any of those monsters that are Level 2 or higher become Level 1 as long as they have a Predator Counter. If you Fusion Summon a DARK monster while this card is in your GY (except during the Damage Step): You can banish this card from your GY, then target 1 card on the field; destroy it. You can only use each effect of \"Predaplanning\" once per turn.",
+      "race": "Normal",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplanning-10375",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN049",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "1.97"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN081",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.95"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 44536921,
+            "image_url": "https://images.ygoprodeck.com/images/cards/44536921.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/44536921.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/44536921.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.19",
+            "tcgplayer_price": "0.47",
+            "ebay_price": "1.99",
+            "amazon_price": "1.95",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 89181134,
+      "name": "Predaplant Chlamydosundew",
+      "typeline": [
+         "Plant",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Monsters with a Predator Counter that you use as Fusion Materials are treated as DARK. During your Main Phase: You can Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using this card on the field and monsters from your hand, field, and/or monsters with a Predator Counter your opponent controls as Fusion Materials. You can only use this effect of \"Predaplant Chlamydosundew\" once per turn.",
+      "race": "Plant",
+      "atk": 600,
+      "def": 200,
+      "level": 2,
+      "attribute": "DARK",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplant-chlamydosundew-7445",
+      "card_sets": [
+         {
+            "set_name": "Fusion Enforcers",
+            "set_code": "FUEN-EN005",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN051",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN071",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.98"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 89181134,
+            "image_url": "https://images.ygoprodeck.com/images/cards/89181134.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/89181134.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/89181134.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.04",
+            "tcgplayer_price": "0.20",
+            "ebay_price": "0.99",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 69946549,
+      "name": "Predaplant Dragostapelia",
+      "typeline": [
+         "Plant",
+         "Fusion",
+         "Effect"
+      ],
+      "type": "Fusion Monster",
+      "humanReadableCardType": "Fusion Effect Monster",
+      "frameType": "fusion",
+      "desc": "1 Fusion Monster + 1 DARK monster\r\nOnce per turn (Quick Effect): You can target 1 face-up monster your opponent controls; place 1 Predator Counter on it, and if it is Level 2 or higher, it becomes Level 1 as long as it has a Predator Counter. Negate the activated effects of your opponent's monsters that have Predator Counters.",
+      "race": "Plant",
+      "atk": 2700,
+      "def": 1900,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplant-dragostapelia-5883",
+      "card_sets": [
+         {
+            "set_name": "2019 Gold Sarcophagus Tin Mega Pack",
+            "set_code": "MP19-EN228",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Collector's Rare",
+            "set_rarity_code": "(CR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Platinum Secret Rare",
+            "set_rarity_code": "(PS)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Quarter Century Secret Rare",
+            "set_rarity_code": "",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "25th Anniversary Rarity Collection",
+            "set_code": "RA01-EN027",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duel Power",
+            "set_code": "DUPO-EN069",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "7.86"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN053",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN075",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.25"
+         },
+         {
+            "set_name": "Soul Fusion",
+            "set_code": "SOFU-EN094",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 69946549,
+            "image_url": "https://images.ygoprodeck.com/images/cards/69946549.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/69946549.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/69946549.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.24",
+            "ebay_price": "3.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.79"
+         }
+      ]
+   },
+   {
+      "id": 99913726,
+      "name": "Predaplant Drosophyllum Hydra",
+      "typeline": [
+         "Plant",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can Special Summon this card (from your hand or GY) by Tributing 1 monster on either player's field with a Predator Counter. You can only Special Summon \"Predaplant Drosophyllum Hydra\" once per turn this way. If this card is on the field or in your GY (Quick Effect): You can banish 1 other \"Predaplant\" monster from your GY, then target 1 face-up monster on the field; it loses 500 ATK. You can only use this effect of \"Predaplant Drosophyllum Hydra\" once per turn.",
+      "race": "Plant",
+      "atk": 800,
+      "def": 2300,
+      "level": 5,
+      "attribute": "DARK",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplant-drosophyllum-hydra-8293",
+      "card_sets": [
+         {
+            "set_name": "Fusion Enforcers",
+            "set_code": "FUEN-EN002",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN050",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN070",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.98"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 99913726,
+            "image_url": "https://images.ygoprodeck.com/images/cards/99913726.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/99913726.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/99913726.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.19",
+            "ebay_price": "0.99",
+            "amazon_price": "0.99",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 5259518,
+      "name": "Predaplant Heliamphorhynchus",
+      "typeline": [
+         "Plant",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If your opponent controls a monster with a Predator Counter: You can Special Summon this card from your hand. If this card in its owner's possession is destroyed by your opponent's card: You can target 1 DARK Dragon or 1 DARK Plant monster in your GY, except \"Predaplant Heliamphorhynchus\"; Special Summon it. You can only use each effect of \"Predaplant Heliamphorhynchus\" once per turn.",
+      "race": "Plant",
+      "atk": 1200,
+      "def": 2400,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplant-heliamphorhynchus-10370",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN046",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.69"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN072",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.92"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 5259518,
+            "image_url": "https://images.ygoprodeck.com/images/cards/5259518.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/5259518.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/5259518.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.15",
+            "ebay_price": "3.70",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 79864860,
+      "name": "Predaplant Triphyoverutum",
+      "typeline": [
+         "Plant",
+         "Fusion",
+         "Effect"
+      ],
+      "type": "Fusion Monster",
+      "humanReadableCardType": "Fusion Effect Monster",
+      "frameType": "fusion",
+      "desc": "3 DARK monsters on the field\r\nGains ATK equal to the total original ATK of all other monsters on the field with a Predator Counter. You can only use each of the following effects of \"Predaplant Triphyoverutum\" once per turn.\r\n● When your opponent Special Summons a monster(s) from their Extra Deck while you control this Fusion Summoned card (Quick Effect): You can negate the Summon, and if you do, destroy that monster(s).\r\n● If your opponent controls a monster with a Predator Counter(s): You can Special Summon this card from your GY in Defense Position.",
+      "race": "Plant",
+      "atk": 3000,
+      "def": 3000,
+      "level": 9,
+      "attribute": "DARK",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplant-triphyoverutum-10342",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN045",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "14.87"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN076",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "4.26"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 79864860,
+            "image_url": "https://images.ygoprodeck.com/images/cards/79864860.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79864860.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79864860.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.92",
+            "tcgplayer_price": "2.44",
+            "ebay_price": "2.99",
+            "amazon_price": "2.13",
+            "coolstuffinc_price": "2.99"
+         }
+      ]
+   },
+   {
+      "id": 72129804,
+      "name": "Predaplast",
+      "type": "Spell Card",
+      "humanReadableCardType": "Quick-Play Spell",
+      "frameType": "spell",
+      "desc": "Reveal any number of \"Predap\" cards in your hand, then target that number of face-up monsters your opponent controls; place 1 Predator Counter on each one, and if you do, any of those monsters that are Level 2 or higher become Level 1 as long as they have a Predator Counter. If your \"Predaplant\" monster would be destroyed by battle, you can banish this card from your GY instead.",
+      "race": "Quick-Play",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaplast-6051",
+      "card_sets": [
+         {
+            "set_name": "2019 Gold Sarcophagus Tin Mega Pack",
+            "set_code": "MP19-EN231",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battles of Legend: Hero's Revenge",
+            "set_code": "BLHR-EN069",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN055",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN078",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.93"
+         },
+         {
+            "set_name": "Soul Fusion",
+            "set_code": "SOFU-EN097",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 72129804,
+            "image_url": "https://images.ygoprodeck.com/images/cards/72129804.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72129804.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72129804.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.06",
+            "tcgplayer_price": "0.10",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 88069597,
+      "name": "Predaponics",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "Once per turn: You can Special Summon 1 Level 4 or lower \"Predaplant\" monster from your hand or GY, but negate its effects (even if this card leaves the field). Once per turn, during your Standby Phase, pay 800 LP or destroy this card.",
+      "race": "Continuous",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaponics-7364",
+      "card_sets": [
+         {
+            "set_name": "Fusion Enforcers",
+            "set_code": "FUEN-EN011",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN054",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN077",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 88069597,
+            "image_url": "https://images.ygoprodeck.com/images/cards/88069597.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/88069597.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/88069597.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.17",
+            "ebay_price": "1.18",
+            "amazon_price": "0.50",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 31643613,
+      "name": "Predapractice",
+      "type": "Spell Card",
+      "humanReadableCardType": "Normal Spell",
+      "frameType": "spell",
+      "desc": "Special Summon 1 \"Predaplant\" monster from your hand, then add 1 \"Predap\" card from your Deck to your hand, except \"Predapractice\", also for the rest of this turn after this card resolves, you cannot Special Summon monsters from the Extra Deck, except Fusion Monsters. You can only activate 1 \"Predapractice\" per turn.",
+      "race": "Normal",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predapractice-10363",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN047",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "13.95"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN079",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 31643613,
+            "image_url": "https://images.ygoprodeck.com/images/cards/31643613.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/31643613.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/31643613.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.20",
+            "tcgplayer_price": "0.26",
+            "ebay_price": "1.26",
+            "amazon_price": "8.04",
+            "coolstuffinc_price": "1.99"
+         }
+      ]
+   },
+   {
+      "id": 8148322,
+      "name": "Predaprime Fusion",
+      "type": "Spell Card",
+      "humanReadableCardType": "Quick-Play Spell",
+      "frameType": "spell",
+      "desc": "If a \"Predaplant\" monster(s) is on the field: Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from either field as material, including 2 or more DARK monsters you control. You can only activate 1 \"Predaprime Fusion\" per turn.",
+      "race": "Quick-Play",
+      "archetype": "Predaplant",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/predaprime-fusion-10379",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN048",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "2.43"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN080",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.92"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 8148322,
+            "image_url": "https://images.ygoprodeck.com/images/cards/8148322.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/8148322.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/8148322.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.12",
+            "tcgplayer_price": "0.21",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 32875265,
+      "name": "Puppet Parade",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "If your opponent controls more monsters than you do: Special Summon \"Gimmick Puppet\" monsters with different names from your Deck, up to the difference, then, if your opponent's LP are at least 2000 higher than yours, you can Set 1 \"Rank-Up-Magic\" Normal Spell directly from your Deck. For the rest of this turn after this card resolves, you cannot Special Summon monsters, except \"Gimmick Puppet\" monsters. You can only activate 1 \"Puppet Parade\" per turn.",
+      "race": "Normal",
+      "archetype": "Gimmick Puppet",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/puppet-parade-10374",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN038",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.42"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN069",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.15"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 32875265,
+            "image_url": "https://images.ygoprodeck.com/images/cards/32875265.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/32875265.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/32875265.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.13",
+            "ebay_price": "1.00",
+            "amazon_price": "1.03",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 56339050,
+      "name": "Roar of the Earthbound Immortal",
+      "type": "Trap Card",
+      "humanReadableCardType": "Continuous Trap",
+      "frameType": "trap",
+      "desc": "Once per turn, if an opponent's monster declares an attack: Target the attacking monster; destroy that target, and if you do, inflict damage to your opponent equal to half the destroyed monster's ATK. You must control an \"Earthbound Immortal\" monster with ATK higher than the ATK of the attacking monster to activate and to resolve this effect.",
+      "race": "Continuous",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/roar-of-the-earthbound-immortal-4795",
+      "card_sets": [
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN159",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.25"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN057",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN058",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.03"
+         },
+         {
+            "set_name": "Stardust Overdrive",
+            "set_code": "SOVR-EN071",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 56339050,
+            "image_url": "https://images.ygoprodeck.com/images/cards/56339050.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/56339050.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/56339050.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.08",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 40771118,
+      "name": "Sentence of Doom",
+      "type": "Trap Card",
+      "humanReadableCardType": "Continuous Trap",
+      "frameType": "trap",
+      "desc": "You can target any number of your Fiend monsters that are banished or in your GY, up to the number of \"Destiny Board\" and/or \"Spirit Message\" cards you control; add them to your hand. You can send this card from your Spell & Trap Zone to the GY; place 1 \"Spirit Message\" card from your hand, Deck, or GY in your Spell & Trap Zone. (This is treated as being placed by the effect of \"Destiny Board\".) You can only use 1 \"Sentence of Doom\" effect per turn, and only once that turn.",
+      "race": "Continuous",
+      "archetype": "Spirit Message",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/sentence-of-doom-10302",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN005",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.18"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN021",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.1"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 40771118,
+            "image_url": "https://images.ygoprodeck.com/images/cards/40771118.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/40771118.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/40771118.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.22",
+            "tcgplayer_price": "0.16",
+            "ebay_price": "4.00",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 41209828,
+      "name": "Starving Venom Fusion Dragon",
+      "typeline": [
+         "Dragon",
+         "Fusion",
+         "Effect"
+      ],
+      "type": "Fusion Monster",
+      "humanReadableCardType": "Fusion Effect Monster",
+      "frameType": "fusion",
+      "desc": "2 DARK monsters on the field, except Tokens\r\nIf this card is Fusion Summoned: You can make this card gain ATK equal to 1 opponent's Special Summoned monster, until the end of this turn. Once per turn: You can target 1 Level 5 or higher monster your opponent controls; until the end of this turn, this card's name becomes that monster's original name, and replace this effect with that monster's original effects. If this Fusion Summoned card is destroyed: You can destroy all your opponent's Special Summoned monsters.",
+      "race": "Dragon",
+      "atk": 2800,
+      "def": 2000,
+      "level": 8,
+      "attribute": "DARK",
+      "archetype": "Venom",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/starving-venom-fusion-dragon-3516",
+      "card_sets": [
+         {
+            "set_name": "2017 Mega-Tin Mega Pack",
+            "set_code": "MP17-EN147",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "9.94"
+         },
+         {
+            "set_name": "Fists of the Gadgets",
+            "set_code": "FIGA-EN060",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "4.72"
+         },
+         {
+            "set_name": "Invasion: Vengeance",
+            "set_code": "INOV-EN038",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "13.55"
+         },
+         {
+            "set_name": "Legendary Dragon Decks",
+            "set_code": "LEDD-ENC25",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "5.31"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN052",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "3.49"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 41209828,
+            "image_url": "https://images.ygoprodeck.com/images/cards/41209828.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41209828.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41209828.jpg"
+         },
+         {
+            "id": 41209827,
+            "image_url": "https://images.ygoprodeck.com/images/cards/41209827.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/41209827.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/41209827.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.84",
+            "tcgplayer_price": "0.69",
+            "ebay_price": "2.24",
+            "amazon_price": "4.69",
+            "coolstuffinc_price": "0.79"
+         }
+      ]
+   },
+   {
+      "id": 39823987,
+      "name": "Sun Dragon Inti",
+      "typeline": [
+         "Dragon",
+         "Synchro",
+         "Effect"
+      ],
+      "type": "Synchro Monster",
+      "humanReadableCardType": "Synchro Effect Monster",
+      "frameType": "synchro",
+      "desc": "\"Fire Ant Ascator\" + 1+ non-Tuner monsters\nIf this card is destroyed by battle and sent to the GY: Destroy the monster that destroyed this card, and if you do, inflict damage to your opponent equal to half the ATK that monster had on the field. Once per turn, during the Standby Phase of the next turn after this card on the field was destroyed: You can target 1 \"Moon Dragon Quilla\" in your GY; Special Summon that target.",
+      "race": "Dragon",
+      "atk": 3000,
+      "def": 2800,
+      "level": 8,
+      "attribute": "LIGHT",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/sun-dragon-inti-3377",
+      "card_sets": [
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN042",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN042",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN241",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.22"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN032",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN052",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.9"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 39823987,
+            "image_url": "https://images.ygoprodeck.com/images/cards/39823987.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/39823987.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/39823987.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.13",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "31.99",
+            "amazon_price": "40.98",
+            "coolstuffinc_price": "0.49"
+         }
+      ]
+   },
+   {
+      "id": 78552773,
+      "name": "Supay",
+      "typeline": [
+         "Fiend",
+         "Tuner",
+         "Effect"
+      ],
+      "type": "Tuner Monster",
+      "humanReadableCardType": "Tuner Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card is sent from the field to the GY by card effect: You can Special Summon 1 \"Oracle of the Sun\" from your Deck, and if you do, double its ATK, also return it to the hand during the End Phase of this turn.",
+      "race": "Fiend",
+      "atk": 300,
+      "def": 100,
+      "level": 1,
+      "attribute": "EARTH",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/supay-6596",
+      "card_sets": [
+         {
+            "set_name": "Absolute Powerforce",
+            "set_code": "ABPF-EN023",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 5D's Mega Pack",
+            "set_code": "LC5D-EN225",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN031",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN047",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.34"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 78552773,
+            "image_url": "https://images.ygoprodeck.com/images/cards/78552773.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/78552773.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/78552773.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.18",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 17315396,
+      "name": "Supay, Duskwalker",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "You can discard 1 card; Special Summon this card from your hand in Defense Position, then you can Special Summon 1 \"Supay\" from your hand or Deck. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Synchro Monsters. You can only use this effect of \"Supay, Duskwalker\" once per turn.",
+      "race": "Spellcaster",
+      "atk": 2200,
+      "def": 1900,
+      "level": 5,
+      "attribute": "EARTH",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/supay-duskwalker-10364",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN025",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "3.16"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN051",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.32"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 17315396,
+            "image_url": "https://images.ygoprodeck.com/images/cards/17315396.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/17315396.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/17315396.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.38",
+            "tcgplayer_price": "0.46",
+            "ebay_price": "0.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 72043279,
+      "name": "Supreme King's Castle",
+      "type": "Spell Card",
+      "humanReadableCardType": "Field Spell",
+      "frameType": "spell",
+      "desc": "You can Fusion Summon Fusion Monsters that must be Special Summoned with \"Dark Fusion\", with effects other than \"Dark Fusion\". Once per turn, during damage calculation, if your Fiend monster battles an opponent's monster: You can send 1 \"Evil HERO\" monster from your Deck or Extra Deck to the GY; your monster gains ATK equal to the Level of the monster sent to the GY x 200, until the end of this turn (even if this card leaves the field).",
+      "race": "Field",
+      "archetype": "Evil HERO",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/supreme-king-s-castle-10378",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN015",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "2.08"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN036",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.32"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 72043279,
+            "image_url": "https://images.ygoprodeck.com/images/cards/72043279.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72043279.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72043279.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.15",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "1.48",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 70109009,
+      "name": "Ultimate Earthbound Immortal",
+      "type": "Trap Card",
+      "humanReadableCardType": "Continuous Trap",
+      "frameType": "trap",
+      "desc": "If a Normal Summoned/Set \"Earthbound Immortal\" monster is on the field: You can target 1 face-up monster on the field; destroy it. You can only use this effect of \"Ultimate Earthbound Immortal\" once per turn.",
+      "race": "Continuous",
+      "archetype": "Earthbound",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/ultimate-earthbound-immortal-10377",
+      "card_sets": [
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN027",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "1.24"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN061",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.9"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 70109009,
+            "image_url": "https://images.ygoprodeck.com/images/cards/70109009.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/70109009.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/70109009.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.05",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "15.50",
+            "amazon_price": "0.45",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 79852326,
+      "name": "Zoma the Spirit",
+      "type": "Trap Card",
+      "humanReadableCardType": "Continuous Trap",
+      "frameType": "trap",
+      "desc": "Special Summon this card in Defense Position as an Effect Monster (Zombie/DARK/Level 4/ATK 1800/DEF 500). (This card is also still a Trap.) If this card Summoned this way is destroyed by battle: Inflict damage to your opponent equal to the ATK of the monster that destroyed it.",
+      "race": "Continuous",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/zoma-the-spirit-6696",
+      "card_sets": [
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN194",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN194",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gold Series: Haunted Mine",
+            "set_code": "GLD5-EN049",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Immortal Destiny",
+            "set_code": "LED5-EN010",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Duelists: Season 3",
+            "set_code": "LDS3-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.16"
+         },
+         {
+            "set_name": "Phantom Darkness",
+            "set_code": "PTDN-EN095",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel GX: Duelists of Shadows",
+            "set_code": "SGX3-ENI38",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel Starter Decks: Twisted Nightmares",
+            "set_code": "SS05-ENA28",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "8.29"
+         },
+         {
+            "set_name": "Speed Duel Tournament Pack 3",
+            "set_code": "STP3-EN013",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Turbo Pack: Booster Five",
+            "set_code": "TU05-EN011",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 79852326,
+            "image_url": "https://images.ygoprodeck.com/images/cards/79852326.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/79852326.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/79852326.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "2.94",
+            "amazon_price": "0.94",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   }
+]

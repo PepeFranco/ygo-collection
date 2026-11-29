@@ -1,0 +1,1572 @@
+[
+   {
+      "id": 24104865,
+      "name": "Alien Mother",
+      "typeline": [
+         "Reptile",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If this card destroys a monster with an A-Counter by battle and sends it to the Graveyard, Special Summon the destroyed monster to your side of the field at the end of the Battle Phase. When this card is removed from the field, all monsters that were Special Summoned by this card's effect are destroyed.",
+      "race": "Reptile",
+      "atk": 2300,
+      "def": 1500,
+      "level": 6,
+      "attribute": "DARK",
+      "archetype": "Alien",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/alien-mother-2083",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN017",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN028",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN028",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 24104865,
+            "image_url": "https://images.ygoprodeck.com/images/cards/24104865.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/24104865.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/24104865.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.46",
+            "tcgplayer_price": "0.46",
+            "ebay_price": "4.95",
+            "amazon_price": "1.53",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 98719226,
+      "name": "Alien Warrior",
+      "typeline": [
+         "Reptile",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "When this card is destroyed by battle and sent to the Graveyard, place 2 A-Counters on the monster that destroyed it. (If a monster with an A-Counter battles an \"Alien\" monster, it loses 300 ATK and DEF for each A-Counter during damage calculation only.)",
+      "race": "Reptile",
+      "atk": 1800,
+      "def": 1000,
+      "level": 4,
+      "attribute": "EARTH",
+      "archetype": "Alien",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/alien-warrior-8201",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN016",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN027",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN027",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 98719226,
+            "image_url": "https://images.ygoprodeck.com/images/cards/98719226.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/98719226.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/98719226.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "1.64",
+            "tcgplayer_price": "2.15",
+            "ebay_price": "11.99",
+            "amazon_price": "1.13",
+            "coolstuffinc_price": "2.99"
+         }
+      ]
+   },
+   {
+      "id": 16255442,
+      "name": "Beckoning Light",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "Discard your entire hand, then for each card you discarded to the GY by this effect, add 1 LIGHT monster from your GY to your hand.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/beckoning-light-1401",
+      "card_sets": [
+         {
+            "set_name": "Ancient Sanctuary",
+            "set_code": "AST-053",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.1"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN014",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Revelation Volume 2",
+            "set_code": "DR2-EN165",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 3: Yugi's World Mega Pack",
+            "set_code": "LCYW-EN293",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Lost Sanctuary Structure Deck",
+            "set_code": "SDLS-EN036",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.72"
+         },
+         {
+            "set_name": "Realm of Light Structure Deck",
+            "set_code": "SDLI-EN033",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.11"
+         },
+         {
+            "set_name": "Spirit Warriors",
+            "set_code": "SPWA-EN057",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "1.5"
+         },
+         {
+            "set_name": "Turbo Pack: Booster Two",
+            "set_code": "TU02-EN005",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 16255442,
+            "image_url": "https://images.ygoprodeck.com/images/cards/16255442.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/16255442.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/16255442.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.14",
+            "tcgplayer_price": "0.19",
+            "ebay_price": "2.85",
+            "amazon_price": "1.04",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 48976825,
+      "name": "Burial from a Different Dimension",
+      "type": "Spell Card",
+      "humanReadableCardType": "Quick-Play Spell",
+      "frameType": "spell",
+      "desc": "Target up to 3 banished monsters; return them to the GY.",
+      "race": "Quick-Play",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/burial-from-a-different-dimension-4179",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN010",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dinosmasher's Fury Structure Deck",
+            "set_code": "SR04-EN025",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duel Terminal 3",
+            "set_code": "DT03-EN044",
+            "set_rarity": "Duel Terminal Super Parallel Rare",
+            "set_rarity_code": "(DSPR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 2",
+            "set_code": "DP03-EN026",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "17.03"
+         },
+         {
+            "set_name": "Lost Sanctuary Structure Deck",
+            "set_code": "SDLS-EN029",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.98"
+         },
+         {
+            "set_name": "Maze of Memories",
+            "set_code": "MAZE-EN057",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Structure Deck: Zombie Horde",
+            "set_code": "SR07-EN032",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "The Secret Forces",
+            "set_code": "THSF-EN051",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "2.94"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 48976825,
+            "image_url": "https://images.ygoprodeck.com/images/cards/48976825.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/48976825.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/48976825.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.15",
+            "tcgplayer_price": "0.25",
+            "ebay_price": "0.99",
+            "amazon_price": "2.13",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 84491298,
+      "name": "Cell Explosion Virus",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "Activate only when an opponent's monster with an A-Counter declares an attack. Destroy all Attack Position monsters your opponent controls.",
+      "race": "Normal",
+      "archetype": "Alien",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/cell-explosion-virus-7089",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN020",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gladiator's Assault",
+            "set_code": "GLAS-EN076",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 84491298,
+            "image_url": "https://images.ygoprodeck.com/images/cards/84491298.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/84491298.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/84491298.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.50",
+            "tcgplayer_price": "0.40",
+            "ebay_price": "1.75",
+            "amazon_price": "1.22",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 81674782,
+      "name": "Dimensional Fissure",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "Any monster sent to the GY is banished instead.",
+      "race": "Continuous",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/dimensional-fissure-6856",
+      "card_sets": [
+         {
+            "set_name": "Battles of Legend: Monstrous Revenge",
+            "set_code": "BLMR-EN088",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN004",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Crossover Breakers",
+            "set_code": "CRBR-EN030",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Revelation Volume 4",
+            "set_code": "DR04-EN227",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "16.62"
+         },
+         {
+            "set_name": "Duelist Saga",
+            "set_code": "DUSA-EN060",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "4.84"
+         },
+         {
+            "set_name": "Enemy of Justice",
+            "set_code": "EOJ-EN047",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN215",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Bonanza",
+            "set_code": "RA03-EN163",
+            "set_rarity": "Platinum Secret Rare",
+            "set_rarity_code": "(PS)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Bonanza",
+            "set_code": "RA03-EN163",
+            "set_rarity": "Quarter Century Secret Rare",
+            "set_rarity_code": "",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Ra Yellow Mega Pack",
+            "set_code": "RYMP-EN081",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "The Dark Emperor Structure Deck",
+            "set_code": "SDDE-EN028",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "4"
+         },
+         {
+            "set_name": "Ultimate Tournament Pack 1",
+            "set_code": "UP01-EN040",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 81674782,
+            "image_url": "https://images.ygoprodeck.com/images/cards/81674782.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/81674782.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/81674782.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.34",
+            "tcgplayer_price": "0.43",
+            "ebay_price": "5.00",
+            "amazon_price": "4.78",
+            "coolstuffinc_price": "0.99"
+         }
+      ]
+   },
+   {
+      "id": 56931015,
+      "name": "Gravity Behemoth",
+      "typeline": [
+         "Beast",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If it is not the first turn of the Duel and there are no cards on the field, you can Normal Summon this card without Tributing. You can destroy all Field Spell Cards on the field. This card cannot attack the turn you activate this effect.",
+      "race": "Beast",
+      "atk": 2300,
+      "def": 2000,
+      "level": 6,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/gravity-behemoth-4852",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN001",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "34.27"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 56931015,
+            "image_url": "https://images.ygoprodeck.com/images/cards/56931015.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/56931015.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/56931015.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "19.83",
+            "tcgplayer_price": "29.97",
+            "ebay_price": "25.00",
+            "amazon_price": "25.01",
+            "coolstuffinc_price": "19.99"
+         }
+      ]
+   },
+   {
+      "id": 63176202,
+      "name": "Great Shogun Shien",
+      "typeline": [
+         "Warrior",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "If you control 2 or more face-up \"Six Samurai\" monsters, you can Special Summon this card (from your hand). Your opponent can only activate 1 Spell/Trap Card each turn. If this card would be destroyed, you can destroy a face-up \"Six Samurai\" monster you control instead.",
+      "race": "Warrior",
+      "atk": 2500,
+      "def": 2400,
+      "level": 7,
+      "attribute": "FIRE",
+      "archetype": "Six Samurai",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/great-shogun-shien-5334",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN008",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN233",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "OTS Tournament Pack 12 (POR)",
+            "set_code": "OP12-PT029",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Ra Yellow Mega Pack",
+            "set_code": "RYMP-EN094",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Samurai Warlords Structure Deck",
+            "set_code": "SDWA-EN009",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "3.19"
+         },
+         {
+            "set_name": "Strike of Neos",
+            "set_code": "STON-EN013",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Strike of Neos",
+            "set_code": "STON-EN013",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 63176202,
+            "image_url": "https://images.ygoprodeck.com/images/cards/63176202.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/63176202.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/63176202.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "1.45",
+            "tcgplayer_price": "0.94",
+            "ebay_price": "10.00",
+            "amazon_price": "1.24",
+            "coolstuffinc_price": "1.99"
+         }
+      ]
+   },
+   {
+      "id": 66337215,
+      "name": "Herald of Creation",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Once per turn: You can discard 1 card, then target 1 Level 7 or higher monster in your Graveyard; add that target to your hand.",
+      "race": "Spellcaster",
+      "atk": 1800,
+      "def": 600,
+      "level": 4,
+      "attribute": "LIGHT",
+      "archetype": "Herald",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/herald-of-creation-5570",
+      "card_sets": [
+         {
+            "set_name": "2-Player Starter Deck: Yuya & Declan",
+            "set_code": "YS15-ENY05",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "4"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN053",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN053",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN009",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dragons Collide Structure Deck",
+            "set_code": "SDDC-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Rise of the Dragon Lords Structure Deck",
+            "set_code": "SDRL-EN003",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.19"
+         },
+         {
+            "set_name": "Rise of the True Dragons Structure Deck",
+            "set_code": "SR02-EN007",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Saber Force Starter Deck",
+            "set_code": "YS15-ENF06",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0.9"
+         },
+         {
+            "set_name": "Saga of Blue-Eyes White Dragon Structure Deck",
+            "set_code": "SDBE-EN015",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.32"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 66337215,
+            "image_url": "https://images.ygoprodeck.com/images/cards/66337215.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/66337215.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/66337215.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.03",
+            "tcgplayer_price": "0.08",
+            "ebay_price": "0.99",
+            "amazon_price": "1.07",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 95503687,
+      "name": "Lumina, Lightsworn Summoner",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Once per turn: You can discard 1 card, then target 1 Level 4 or lower \"Lightsworn\" monster in your GY; Special Summon that target. Once per turn, during your End Phase: Send the top 3 cards of your Deck to the GY.",
+      "race": "Spellcaster",
+      "atk": 1000,
+      "def": 1000,
+      "level": 3,
+      "attribute": "LIGHT",
+      "archetype": "Lightsworn",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/lumina-lightsworn-summoner-7956",
+      "card_sets": [
+         {
+            "set_name": "Battles of Legend: Chapter 1",
+            "set_code": "BLC1-EN057",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battles of Legend: Light's Revenge",
+            "set_code": "BLLR-EN038",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN005",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN247",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Light of Destruction",
+            "set_code": "LODT-EN021",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Ra Yellow Mega Pack",
+            "set_code": "RYMP-EN102",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Realm of Light Structure Deck",
+            "set_code": "SDLI-EN012",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.53"
+         },
+         {
+            "set_name": "The Lost Art Promotion (series)",
+            "set_code": "LART-EN045",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "The Lost Art Promotion 2022",
+            "set_code": "LART-EN045",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 95503687,
+            "image_url": "https://images.ygoprodeck.com/images/cards/95503687.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/95503687.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/95503687.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.12",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "0.99",
+            "amazon_price": "2.00",
+            "coolstuffinc_price": "0.99"
+         }
+      ]
+   },
+   {
+      "id": 80304126,
+      "name": "Magician's Valkyria",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Monsters your opponent controls cannot target face-up Spellcaster-Type monsters for attacks, except this one.",
+      "race": "Spellcaster",
+      "atk": 1600,
+      "def": 1800,
+      "level": 4,
+      "attribute": "LIGHT",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/magician-s-valkyria-6735",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN006",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Collectible Tins 2010 Wave 2",
+            "set_code": "CT07-EN022",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "8.61"
+         },
+         {
+            "set_name": "Legendary Decks II",
+            "set_code": "LDK2-ENY17",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.06"
+         },
+         {
+            "set_name": "Shonen Jump Vol. 4, Issue 11 promotional card",
+            "set_code": "JUMP-EN009",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "20.99"
+         },
+         {
+            "set_name": "Spellcaster's Command Structure Deck: Special Edition",
+            "set_code": "SDSC-ENSE1",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Starter Deck: Yugi Reloaded",
+            "set_code": "YSYR-EN023",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "2.53"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 80304126,
+            "image_url": "https://images.ygoprodeck.com/images/cards/80304126.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/80304126.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/80304126.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.07",
+            "tcgplayer_price": "0.14",
+            "ebay_price": "6.95",
+            "amazon_price": "15.49",
+            "coolstuffinc_price": "0.99"
+         }
+      ]
+   },
+   {
+      "id": 15800838,
+      "name": "Mind Crush",
+      "type": "Trap Card",
+      "humanReadableCardType": "Normal Trap",
+      "frameType": "trap",
+      "desc": "Declare 1 card name; if that card is in your opponent's hand, they must discard all copies of it, otherwise you discard 1 random card.",
+      "race": "Normal",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/mind-crush-1359",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN003",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Revelation Volume 3",
+            "set_code": "DR3-EN056",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gates of the Underworld Structure Deck",
+            "set_code": "SDGU-EN035",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.65"
+         },
+         {
+            "set_name": "Legendary Collection 3: Yugi's World Mega Pack",
+            "set_code": "LCYW-EN295",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Soul of the Duelist",
+            "set_code": "SOD-EN056",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Soul of the Duelist",
+            "set_code": "SOD-EN056",
+            "set_rarity": "Short Print",
+            "set_rarity_code": "(SP)",
+            "set_price": "1.59"
+         },
+         {
+            "set_name": "Speed Duel Tournament Pack 4",
+            "set_code": "STP4-EN005",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel: Battle City Box",
+            "set_code": "SBCB-EN036",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.43"
+         },
+         {
+            "set_name": "Speed Duel: Streets of Battle City",
+            "set_code": "SBC1-ENE19",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Speed Duel: Streets of Battle City",
+            "set_code": "SBC1-ENE19",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Structure Deck: Dark World",
+            "set_code": "SR13-EN037",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Structure Deck: Lair of Darkness",
+            "set_code": "SR06-EN037",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 15800838,
+            "image_url": "https://images.ygoprodeck.com/images/cards/15800838.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/15800838.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/15800838.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.17",
+            "tcgplayer_price": "0.22",
+            "ebay_price": "4.44",
+            "amazon_price": "4.74",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 37011715,
+      "name": "Miraculous Rebirth",
+      "type": "Spell Card",
+      "humanReadableCardType": "Quick-Play Spell",
+      "frameType": "spell",
+      "desc": "Activate only as Chain Link 4 or higher. Select 1 monster from either player's Graveyard and Special Summon it. You cannot activate this card if multiple cards/effects with the same name are in that Chain.",
+      "race": "Quick-Play",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/miraculous-rebirth-3129",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Cyberdark Impact",
+            "set_code": "CDIP-EN044",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Cyberdark Impact",
+            "set_code": "CDIP-EN044",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 37011715,
+            "image_url": "https://images.ygoprodeck.com/images/cards/37011715.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/37011715.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/37011715.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.14",
+            "tcgplayer_price": "0.11",
+            "ebay_price": "2.99",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 14181608,
+      "name": "Mushroom Man",
+      "typeline": [
+         "Plant",
+         "Normal"
+      ],
+      "type": "Normal Monster",
+      "humanReadableCardType": "Normal Monster",
+      "frameType": "normal",
+      "desc": "Found in humid regions, this creature attacks enemies with a lethal rain of poison spores.",
+      "race": "Plant",
+      "atk": 800,
+      "def": 600,
+      "level": 2,
+      "attribute": "EARTH",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/mushroom-man-1214",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN012",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "4.33"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 14181608,
+            "image_url": "https://images.ygoprodeck.com/images/cards/14181608.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/14181608.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/14181608.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "1.53",
+            "tcgplayer_price": "5.72",
+            "ebay_price": "3.00",
+            "amazon_price": "1.14",
+            "coolstuffinc_price": "2.99"
+         }
+      ]
+   },
+   {
+      "id": 4906301,
+      "name": "Necro Gardna",
+      "typeline": [
+         "Warrior",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "During your opponent's turn: You can banish this card from your Graveyard; negate the next attack this turn from a monster your opponent controls (this is a Quick Effect).",
+      "race": "Warrior",
+      "atk": 600,
+      "def": 1300,
+      "level": 3,
+      "attribute": "DARK",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/necro-gardna-436",
+      "card_sets": [
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN052",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Battle Pack 2: War of the Giants",
+            "set_code": "BP02-EN052",
+            "set_rarity": "Mosaic Rare",
+            "set_rarity_code": "(MSR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN011",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duel Terminal 5a",
+            "set_code": "DT05-EN004",
+            "set_rarity": "Duel Terminal Normal Parallel Rare",
+            "set_rarity_code": "(DNPR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gold Series 2009",
+            "set_code": "GLD2-EN027",
+            "set_rarity": "Gold Rare",
+            "set_rarity_code": "(GUR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN027",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Premium Gold",
+            "set_code": "PGLD-EN063",
+            "set_rarity": "Gold Rare",
+            "set_rarity_code": "(GUR)",
+            "set_price": "1.65"
+         },
+         {
+            "set_name": "Ra Yellow Mega Pack",
+            "set_code": "RYMP-EN009",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Realm of Light Structure Deck",
+            "set_code": "SDLI-EN023",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.22"
+         },
+         {
+            "set_name": "Tactical Evolution",
+            "set_code": "TAEV-EN012",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Tactical Evolution",
+            "set_code": "TAEV-EN012",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "The Secret Forces",
+            "set_code": "THSF-EN034",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "1.59"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 4906301,
+            "image_url": "https://images.ygoprodeck.com/images/cards/4906301.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/4906301.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/4906301.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.31",
+            "tcgplayer_price": "0.35",
+            "ebay_price": "1.49",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   },
+   {
+      "id": 43237273,
+      "name": "Neo-Spacian Dark Panther",
+      "typeline": [
+         "Beast",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Once per turn: You can target 1 face-up monster your opponent controls; until the End Phase, this card's name becomes that monster's original name, also replace this effect with that monster's original effects (if any).",
+      "race": "Beast",
+      "atk": 1000,
+      "def": 500,
+      "level": 3,
+      "attribute": "DARK",
+      "archetype": "Neo-Spacian",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/neo-spacian-dark-panther-3684",
+      "card_sets": [
+         {
+            "set_name": "Battles of Legend: Relentless Revenge",
+            "set_code": "BLRR-EN052",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN015",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Jaden Yuki 2",
+            "set_code": "DP03-EN007",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+            "set_code": "LCGX-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "3.06"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN005",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Power of the Duelist",
+            "set_code": "POTD-EN005",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 43237273,
+            "image_url": "https://images.ygoprodeck.com/images/cards/43237273.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43237273.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43237273.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "1.71",
+            "tcgplayer_price": "0.52",
+            "ebay_price": "4.93",
+            "amazon_price": "4.83",
+            "coolstuffinc_price": "2.99"
+         }
+      ]
+   },
+   {
+      "id": 43711255,
+      "name": "Prohibition",
+      "type": "Spell Card",
+      "humanReadableCardType": "Continuous Spell",
+      "frameType": "spell",
+      "desc": "Activate by declaring 1 card name. Cards with that name, and their effects, cannot be used. Cards already on the field are not affected (including face-down cards).",
+      "race": "Continuous",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/prohibition-3731",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN002",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 3: Yugi's World Mega Pack",
+            "set_code": "LCYW-EN267",
+            "set_rarity": "Secret Rare",
+            "set_rarity_code": "(ScR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Machina Mayhem Structure Deck",
+            "set_code": "SDMM-EN022",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "3.72"
+         },
+         {
+            "set_name": "Pharaoh's Servant",
+            "set_code": "PSV-039",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "5.97"
+         },
+         {
+            "set_name": "Pharaoh's Servant",
+            "set_code": "PSV-E039",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Pharaoh's Servant",
+            "set_code": "PSV-EN039",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 43711255,
+            "image_url": "https://images.ygoprodeck.com/images/cards/43711255.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/43711255.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/43711255.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.16",
+            "tcgplayer_price": "2.07",
+            "ebay_price": "4.97",
+            "amazon_price": "4.00",
+            "coolstuffinc_price": "2.75"
+         }
+      ]
+   },
+   {
+      "id": 93016201,
+      "name": "Royal Oppression",
+      "type": "Trap Card",
+      "humanReadableCardType": "Continuous Trap",
+      "frameType": "trap",
+      "desc": "Either player can pay 800 Life Points to negate the Special Summon of a monster(s), and/or an effect that Special Summons a monster(s), and destroy those cards.",
+      "race": "Continuous",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/royal-oppression-7741",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN013",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Dark Beginning 2",
+            "set_code": "DB2-EN200",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "9.25"
+         },
+         {
+            "set_name": "Duel Terminal 4",
+            "set_code": "DT04-EN048",
+            "set_rarity": "Duel Terminal Normal Parallel Rare",
+            "set_rarity_code": "(DNPR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Gold Series 4: Pyramids Edition",
+            "set_code": "GLD4-EN047",
+            "set_rarity": "Gold Rare",
+            "set_rarity_code": "(GUR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legacy of Darkness",
+            "set_code": "LOD-091",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "10.16"
+         },
+         {
+            "set_name": "Legacy of Darkness",
+            "set_code": "LOD-EN091",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0.00"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN120",
+            "set_rarity": "Platinum Secret Rare",
+            "set_rarity_code": "(PS)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Quarter Century Stampede",
+            "set_code": "RA04-EN120",
+            "set_rarity": "Quarter Century Secret Rare",
+            "set_rarity_code": "",
+            "set_price": "0"
+         }
+      ],
+      "banlist_info": {
+         "ban_tcg": "Forbidden",
+         "ban_ocg": "Forbidden"
+      },
+      "card_images": [
+         {
+            "id": 93016201,
+            "image_url": "https://images.ygoprodeck.com/images/cards/93016201.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/93016201.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/93016201.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "9.64",
+            "tcgplayer_price": "8.00",
+            "ebay_price": "8.95",
+            "amazon_price": "12.98",
+            "coolstuffinc_price": "7.99"
+         }
+      ]
+   },
+   {
+      "id": 73665146,
+      "name": "Silent Magician LV4",
+      "typeline": [
+         "Spellcaster",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Each time your opponent draws a card(s), place 1 Spell Counter on this card (max. 5). This card gains 500 ATK for each Spell Counter on it. During the Standby Phase of your next turn after the 5th Spell Counter is placed on this card: You can send this face-up card with 5 Spell Counters on it to the Graveyard; Special Summon 1 \"Silent Magician LV8\" from your hand or Deck.",
+      "race": "Spellcaster",
+      "atk": 1000,
+      "def": 1000,
+      "level": 4,
+      "attribute": "LIGHT",
+      "archetype": "Silent Magician",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/silent-magician-lv4-6187",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN007",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duelist Pack: Rivals of the Pharaoh",
+            "set_code": "DPRP-EN019",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Legendary Collection 3: Yugi's World Mega Pack",
+            "set_code": "LCYW-EN037",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.49"
+         },
+         {
+            "set_name": "Legendary Decks II",
+            "set_code": "LDK2-ENY14",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.62"
+         },
+         {
+            "set_name": "Yu-Gi-Oh! Nightmare Troubadour promotional cards",
+            "set_code": "NTR-EN001",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "9.73"
+         },
+         {
+            "set_name": "Yugi's Legendary Decks",
+            "set_code": "YGLD-ENC05",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "1.51"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 73665146,
+            "image_url": "https://images.ygoprodeck.com/images/cards/73665146.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/73665146.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/73665146.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.09",
+            "tcgplayer_price": "0.13",
+            "ebay_price": "3.89",
+            "amazon_price": "0.25",
+            "coolstuffinc_price": "0.25"
+         }
+      ]
+   },
+   {
+      "id": 72634965,
+      "name": "Vanity's Ruler",
+      "typeline": [
+         "Fairy",
+         "Effect"
+      ],
+      "type": "Effect Monster",
+      "humanReadableCardType": "Effect Monster",
+      "frameType": "effect",
+      "desc": "Cannot be Special Summoned. Your opponent cannot Special Summon monsters.",
+      "race": "Fairy",
+      "atk": 2500,
+      "def": 1600,
+      "level": 8,
+      "attribute": "LIGHT",
+      "ygoprodeck_url": "https://ygoprodeck.com/card/vanity-s-ruler-6096",
+      "card_sets": [
+         {
+            "set_name": "Champion Pack: Game Eight",
+            "set_code": "CP08-EN018",
+            "set_rarity": "Common",
+            "set_rarity_code": "(C)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Cyberdark Impact",
+            "set_code": "CDIP-EN024",
+            "set_rarity": "Rare",
+            "set_rarity_code": "(R)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Cyberdark Impact",
+            "set_code": "CDIP-EN024",
+            "set_rarity": "Ultimate Rare",
+            "set_rarity_code": "(UtR)",
+            "set_price": "0"
+         },
+         {
+            "set_name": "Duel Overload",
+            "set_code": "DUOV-EN061",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "1.87"
+         }
+      ],
+      "card_images": [
+         {
+            "id": 72634965,
+            "image_url": "https://images.ygoprodeck.com/images/cards/72634965.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/72634965.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/72634965.jpg"
+         }
+      ],
+      "card_prices": [
+         {
+            "cardmarket_price": "0.50",
+            "tcgplayer_price": "1.56",
+            "ebay_price": "1.93",
+            "amazon_price": "0.39",
+            "coolstuffinc_price": "0.39"
+         }
+      ]
+   }
+]
